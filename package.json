@@ -1,0 +1,11 @@
+{
+  "name": "rayon77",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Район 77 - аркада про город, тачки и копов",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}
